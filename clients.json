@@ -1,8 +1,8 @@
 {
   "registryVersion": 1,
-  "registrySequence": 1,
-  "publishedUtc": "2026-12-07T22:15:26.4713972+00:00",
-  "validUntilUtc": "2027-06-05T22:15:26.4713972+00:00",
+  "registrySequence": 2,
+  "publishedUtc": "2026-12-07T22:21:00.2242260+00:00",
+  "validUntilUtc": "2027-06-05T22:21:00.2242260+00:00",
   "signingKeyId": "4341697167E38E6096CD338E311FB45E8D98A324800F547759D34DF4BAD15783",
   "companies": [
     {
@@ -19,6 +19,26 @@
         {
           "keyId": "CFC0B5CA4ACDC57F66A83FB150B7AE23B4E3D484DC808B25D435C7E9E507B9BF",
           "publicKey": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEA7lvAWPy8LqQH5O5p4fk0Vu+TwiNjgztAEuQk+eEmUxK93LdhyqqwblxCZFyoLkRzbNUw/ssrSDHgFhpQqPgeNCMQaRxMqlx8srw8IFnzeTVnD7rbIf5M1ouRgL3SMWJs4amOj8ljGstAl56Q51mBEjKk5wEvG+PpZ+edmVcmv/NjSDu248iFwLJsPqpLaqEsriKeA/j3sbfF5Yxx0UKbF9FCJCBIqW69H9JOcgt5selVZf8M3x2m6hT4RzKFfm0zh+/9eIAiEbyXb9uL22YbPJEH0sMBIGGlFId3UoqE9dAi+RNaYeO7qEuEP/5agb9sLUZs3sVadQhe3TIZAMqj3PVsR6T6NP1BKKSZtQP2Nms9YMHDH1McoU2gSkjQDYfKHS01WmU85jqPrNMRw7dIJNoJBjCP8dCR4TOGvFWTd5nridXIP04j0EG47SMvigRqJna7XUlNUeOFujRu38xdUI+LXzzyDNdPBbaVSN+P7NuxBk9e4H4EMGaFEc7Bjlv9AgMBAAE=",
+          "status": 1,
+          "firstSequence": 1,
+          "lastSequence": null
+        }
+      ]
+    },
+    {
+      "clientGuid": "739b67a6-942e-4762-a3bb-98bdfba60f14",
+      "catalogGuid": "f3230e5b-a981-4499-b7d6-36188fdb8106",
+      "companyName": "DEMO-B",
+      "route": {
+        "owner": "kovent-demo",
+        "repository": "kovent-katalog-demob",
+        "branch": "main"
+      },
+      "minimumSequence": 1,
+      "publishers": [
+        {
+          "keyId": "83740B88A52AE57AF26FA84D88840A288E6A44B00A6200BCB4FA679DF43A3527",
+          "publicKey": "MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAuqTFrVoCMxUid9/cMLYRd/2PTvW0K+hzUAR0l7PZBnCvJH4fApK5uOEn8q8P2rSfqxxVxSqL/HYiiCbcAFvCmLxK+MG7vkQK7OE8j5jS1lGNXj2n40/mtg9tQh/e293qSXYEXD4D1Ry5XeRrlK2aBe/Nw5FZvWMCiH61Y2i5IvjA9+FhMK5xlWZ8JGymAIorzegOg+6rpzTGXaHN77N80mSHdo/yXux9G+gIfSZVgGlHJZriVPA6KEHto21jCKNxlc84l9Vine4f4RawC6FJxZtdqlThtWM5bMnlVzxpEkK7F4FXHKdxXf/OA3BPNIkQKIUZyXxw3ZnwLYDOthT619I7McogJkCKqoZgyG8lO8p3UZ/LVIqthmV/2Q1lSTCNsVxYejwAcpze08uF9RM3h/sBujNSCHLp4e0SrwQdtpnHoQdd7BHi2gBhWU1JvYgRv5V+RFa8Yz3CS+vQSblWExyk6MTQZmN13/3dqnciRjpkz/0K1ApsDc2Ce0XU3rHBAgMBAAE=",
           "status": 1,
           "firstSequence": 1,
           "lastSequence": null

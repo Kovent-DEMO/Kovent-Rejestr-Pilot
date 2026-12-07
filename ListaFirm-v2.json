@@ -11,6 +11,17 @@
       "branch": "main",
       "catalogPath": "legacy/katalogDEMOA.db",
       "manifestPath": "legacy/versionDEMOA.json"
+    },
+    {
+      "clientGuid": "739b67a6-942e-4762-a3bb-98bdfba60f14",
+      "companyName": "DEMO-B",
+      "catalogCompany": "DEMO-B Wentylacja",
+      "owner": "kovent-demo",
+      "repository": "kovent-katalog-demob",
+      "repositoryId": 1487641740,
+      "branch": "main",
+      "catalogPath": "legacy/katalogDEMOB.db",
+      "manifestPath": "legacy/versionDEMOB.json"
     }
   ]
 }
