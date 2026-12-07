@@ -1,0 +1,16 @@
+{
+  "registryVersion": 2,
+  "companies": [
+    {
+      "clientGuid": "1fb6a8af-98e3-4085-8512-935ebc27985e",
+      "companyName": "DEMO-A",
+      "catalogCompany": "DEMO-A Wentylacja",
+      "owner": "kovent-demo",
+      "repository": "kovent-katalog-demoa",
+      "repositoryId": 1487639376,
+      "branch": "main",
+      "catalogPath": "legacy/katalogDEMOA.db",
+      "manifestPath": "legacy/versionDEMOA.json"
+    }
+  ]
+}
