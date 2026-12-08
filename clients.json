@@ -1,8 +1,8 @@
 {
   "registryVersion": 1,
-  "registrySequence": 2,
-  "publishedUtc": "2026-12-07T22:21:00.2242260+00:00",
-  "validUntilUtc": "2027-06-05T22:21:00.2242260+00:00",
+  "registrySequence": 3,
+  "publishedUtc": "2026-12-08T08:21:38.6489291+00:00",
+  "validUntilUtc": "2027-06-06T08:21:38.6489291+00:00",
   "signingKeyId": "4341697167E38E6096CD338E311FB45E8D98A324800F547759D34DF4BAD15783",
   "companies": [
     {
