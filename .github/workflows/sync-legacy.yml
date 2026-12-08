@@ -1,0 +1,40 @@
+name: Synchronizacja Legacy
+
+on:
+  workflow_dispatch:
+    inputs:
+      client_guid:
+        description: ClientGuid klienta DEMO (puste pole oznacza wszystkich)
+        type: string
+        required: false
+      preview:
+        description: Sprawdź bez zapisu
+        type: boolean
+        default: false
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: demo-legacy-main
+  cancel-in-progress: false
+
+jobs:
+  compatibility:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Sprawdź i zsynchronizuj pary katalogów
+        env:
+          PILOT_CLIENT_GUID: ${{ inputs.client_guid }}
+          PILOT_PREVIEW: ${{ inputs.preview }}
+        run: python3 compatibility/sync_legacy.py
