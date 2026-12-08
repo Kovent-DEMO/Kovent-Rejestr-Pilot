@@ -4,5 +4,11 @@
     "LinkDB": "https://raw.githubusercontent.com/kovent-demo/Kovent-Rejestr-Pilot/main/katalogDEMOA.db",
     "LinkV": "https://raw.githubusercontent.com/kovent-demo/Kovent-Rejestr-Pilot/main/versionDEMOA.json",
     "CatalogCompany": "DEMO-A Wentylacja"
+  },
+  {
+    "Firma": "DEMO-B",
+    "LinkDB": "https://raw.githubusercontent.com/kovent-demo/Kovent-Rejestr-Pilot/main/katalogDEMOB.db",
+    "LinkV": "https://raw.githubusercontent.com/kovent-demo/Kovent-Rejestr-Pilot/main/versionDEMOB.json",
+    "CatalogCompany": "DEMO-B Wentylacja"
   }
 ]
